@@ -1,7 +1,7 @@
-# Pagem Next: Technical Specification & Implementation Plan
+# Android Interact MCP: Technical Specification & Implementation Plan
 
 ## Project Overview
-Pagem Next is a modern communication and action platform designed to replace Pagem. It leverages the Model Context Protocol (MCP) to enable rich, interactive experiences between a central web server and an Android client. Key features include real-time paging, location-based requests, and interactive user prompts.
+Android Interact MCP is a modern communication and action platform designed to replace Pagem. It leverages the Model Context Protocol (MCP) to enable rich, interactive experiences between a central web server and an Android client. Key features include real-time paging, location-based requests, and interactive user prompts.
 
 ## Architecture
 The project consists of two primary components:
